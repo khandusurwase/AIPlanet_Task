@@ -1,0 +1,5 @@
+pip install langchain==0.3.20
+pip install crewai==0.80.0
+pip install langchain-community==0.3.19 
+pip install crewai-tools==0.38.0
+pip install databricks-sdk==0.57.0
